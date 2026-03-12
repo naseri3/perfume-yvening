@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        fieldset {
+            width: 400px;
+            text-align: center;
+            background-color: white;
+        }
+
+        div.box {
+            width: 500px;
+            height: 50px;
+            box-align: center middle;
+            margin: 10px;
+            padding: 10px;
+            display: none;
+            background-color: #ffcc00;
+        }
+    </style>
+</head>
+
+<body>
+
+    <fieldset>
+        <legend>검색할 항목을 선택하세요</legend>
+        <input type="radio" id="title" name="category" onclick="showDiv(this);">제목
+        <input type="radio" id="date" name="category" onclick="showDiv(this);">날짜
+        <input type="radio" id="writer" name="category" onclick="showDiv(this);">작성자
+    </fieldset>
+
+    <hr>
+
+    <div id="titleBox" class="box">
+        <form method="post" action="">
+            검색할 제목을 입력하세요: <br>
+            <input type="search" name="title" size="50"> &nbsp;
+            <input type="submit" value="검색">
+        </form>
+    </div>
+
+    <div id="dataBox" class="box">
+        <form method="post" action="">
+            검색할 날짜를 입력하세요:
+            <br>
+            <input type="date" name="start">
+            - <input type="date" name="end"> &nbsp;
+            <input type="submit" value="검색">
+        </form>
+    </div>
+
+    <div id="writerBox" class="box">
+        <form action="">
+            검색할 작성자 아이디를 입력하세요: <br>
+            <input type="search" name="writer"> &nbsp;
+            <input type="submit" value="검색">
+        </form>
+    </div>
+
+    <script>
+        function showDiv(element) {
+            var tag = document.getElementsByClassName("box");
+
+            console.log(tag);
+
+            for (var i = 0; i < tag.length; i++) {
+                if (element.id + "Box" == tag[i].id)
+                    tag[i].style.display = "block";
+                else
+                    tag[i].style.display = "none";
+
+            }
+        }
+    </script>
+
+
+
+
+</body>
+
+</html>

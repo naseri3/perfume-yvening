@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        function selectchg(obj) { //체크박스 선택시 불려질 함수
+            var ef = document.form1;
+            if (obj.value == "2년") {
+                ef.choice2.options.length = 0; //기존 옵션은 모두 삭제
+                ef.choice2.options[0] = new Option("1개월", "1개월");
+                ef.choice2.options[1] = new Option("2개월", "2개월");
+                ef.choice2.options[2] = new Option("3개월", "3개월");
+                ef.choice2.options[3] = new Option("4개월", "4개월");
+                ef.choice2.options[4] = new Option("5개월", "5개월");
+                ef.choice2.options[5] = new Option("6개월", "6개월");
+            } else if (obj.value == "1년") {
+                ef.choice2.options.length = 0;
+                ef.choice2.options[0] = new Option("1개월", "1개월");
+                ef.choice2.options[1] = new Option("2개월", "2개월");
+                ef.choice2.options[2] = new Option("3개월", "3개월");
+            } else {
+                ef.choice2.options.length = 0;
+                ef.choice2.options[0] = new Option("", "");
+            }
+        }
+    </script>
+
+    <input name="choice1" type="radio" value="2년" onClick="javascript:selectchg(this);"> 2년
+    <input name="choice1" type="radio" value="1년" onClick="javascript:selectchg(this);"> 1년
+
+    <select name="choice2" id="choice2" style="WIDTH: 90px">
+        <option value=""></option>
+    </select>
+</body>
+
+</html>

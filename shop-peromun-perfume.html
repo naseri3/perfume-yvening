@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>와이브닝 | PEROMUN PERFUME</title>
+	<!-- css -->
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+		integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+		crossorigin="anonymous" referrerpolicy="no-referrer" />
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.compat.min.css"
+		integrity="sha512-b42SanD3pNHoihKwgABd18JUZ2g9j423/frxIP5/gtYgfBz/0nDHGdY/3hi+3JwhSckM3JLklQ/T6tJmV7mZEw=="
+		crossorigin="anonymous" referrerpolicy="no-referrer" />
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.5/css/lightbox.min.css"
+		integrity="sha512-xtV3HfYNbQXS/1R1jP53KbFcU9WXiSA1RFKzl5hRlJgdOJm4OxHCWYpskm6lN0xp0XtKGpAfVShpbvlFH3MDAA=="
+		crossorigin="anonymous" referrerpolicy="no-referrer" />
+	<link rel="stylesheet" href="./assets/css/style.css">
+
+</head>
+
+<body>
+	<!-- scroll top btn -->
+	<a id="scrolltoTop">Top</a>
+	<a href="http://" target="_self">
+		<div id="talk"></div>
+	</a>
+
+	<!-- header -->
+	<header id="header"></header>
+
+	<!-- product -->
+	<section id="product">
+		<div class="container">
+			<div class="d-flex flex-column row-vh">
+				<div class="m-0 category">
+					<nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb" class="category-item">
+						<ol class="breadcrumb">
+							<li class="breadcrumb-item"><a href="#">Home</a></li>
+							<li class="breadcrumb-item active" aria-current="page">Shop</li>
+						</ol>
+					</nav>
+				</div>
+				<div class="row">
+					<!-- 상세페이지 왼쪽 -->
+					<div class="col-6 img-wrap pb-5">
+						<!-- 상품 이미지 -->
+						<div class="text-center pb-4 img-container">
+							<img src="http://naseuri.com/portfolio/perfume/image/pheromone-perfume-1.png"
+								alt="와이브닝 페로문 퍼퓸 이미지" width="500" id="img-big" class="slide-animation image">
+						</div>
+						<div class="sub-img text-center pb-3">
+							<img src="http://naseuri.com/portfolio/perfume/image/pheromone-perfume-1.png"
+								alt="와이브닝 페로문 퍼퓸 이미지 1" class="p-1" id="img-small"
+								onmouseover="showBig('pheromone-perfume-1.png')">
+							<img src="http://naseuri.com/portfolio/perfume/image/pheromone-perfume-2.png"
+								alt="와이브닝 페로문 퍼퓸 이미지 2" class="p-1" id="img-small"
+								onmouseover="showBig('pheromone-perfume-2.png')">
+							<img src="http://naseuri.com/portfolio/perfume/image/pheromone-perfume-3.png"
+								alt="와이브닝 페로문 퍼퓸 이미지 3" class="p-1" id="img-small"
+								onmouseover="showBig('pheromone-perfume-3.png')">
+							<img src="http://naseuri.com/portfolio/perfume/image/pheromone-perfume-4.png"
+								alt="와이브닝 페로문 퍼퓸 이미지 4" class="p-1" id="img-small"
+								onmouseover="showBig('pheromone-perfume-4.png')">
+						</div>
+						<!-- 상품 리뷰 -->
+						<div class="product-review">
+							<h3 class="mt-5">REVIEW <span>(930) <a href="#">전체 상품</a></span> </h3>
+							<div class="review-star text-center my-3">
+								<h1><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+										class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+										class="fa-solid fa-star"></i> 4.6</h1>
+							</div>
+							<p class="text-center text mb-4">91%의 구매자가 이 상품을 좋아합니다.</p>
+							<div class="text-center">
+								<a href="#" target="_blank">
+									<button class="review-btn">상품 리뷰 작성하기</button>
+								</a>
+							</div>
+						</div>
+					</div>
+					<!-- 상세페이지 오른쪽 -->
+					<div class="col-6 shop-info pb-5">
+						<h1>YVENING PEROMUN PERFUME</h1>
+						<h5>와이브닝 페로문 퍼퓸</h5>
+						<div class="icon-star">
+							<i class="fa-solid fa-star fa-lg"></i><i class="fa-solid fa-star fa-lg"></i><i
+								class="fa-solid fa-star fa-lg"></i><i class="fa-solid fa-star fa-lg"></i><i
+								class="fa-solid fa-star fa-lg"></i> <span>(930)</span>
+						</div>
+						<div class="price text-left mt-5">
+							<h3>40%</h3>
+							<h1>39,800원</h1>
+							<h5>65,900원</h5>
+						</div>
+						<div class="coupon mt-4">
+							<img src="http://naseuri.com/portfolio/perfume/image/coupon.png" alt="" class="coupon-img">
+						</div>
+						<div class="delivery mt-4">
+							<p>배송방법<span>택배</span></p>
+							<p>배 송 비 <span> 3,000원 (50,000원 이상 구매 시 무료)</span></p>
+						</div>
+						<div class="discount">
+							<label for="discount" class="me-4">특별할인가</label>
+							<select name="discount" id="discount">
+								<option value="choice">- [필수] 옵션을 선택해 주세요 -</option>
+								<option value="count-53">[53%] 페르몬 퍼퓸 2개 62000원(+22,200원)</option>
+								<option value="count-55">[55%] 페르몬 퍼퓸 3+1개 119000원(+79,200원)</option>
+								<option value="count-40">[40%] 페르몬 퍼퓸 1개 39800원</option>
+							</select>
+						</div>
+						<div class="discount">
+							<label for="discount" class="me-4">함께 구매시 추가할인</label>
+							<select name="discount" id="discount">
+								<option value="choice">- [필수] 옵션을 선택해 주세요 -</option>
+								<option value="count-13">- &lt;3000원 추가할인&gt; 락토큐어 이너퍼퓸 1개(Y존 생기) 26800원 (-13,000원)
+								</option>
+								<option value="count-1">- &lt;3000원 추가할인&gt; 핑크크림 1개(미백 개선) 39900원 (+100원)</option>
+								<option value="count-7">- &lt;3000원 추가할인&gt; 시크릿 볼륨 크림&컵 1세트(탄력 개선) 46800원 (+7,000원)
+								</option>
+								<option value="count-3">- &lt;3000원 추가할인&gt; 시크릿존 SOS 패치 1박스 (4EA)(왁싱 후 케어) 35900원
+									(-3,900원)</option>
+							</select>
+						</div>
+						<div class="total">
+							TOTAL <h1>0 <span>(0개)</span></h1>
+						</div>
+						<a href="#" target="_blank" class="text-decoration-none"><button type="button"
+								class="purchase">구매하기</button></a>
+						<div class="shopping text-center">
+							<a href="#"><button class="cart"><i class="fa-solid fa-cart-shopping"></i> 장바구니</button></a>
+							<a href="#"><button class="heart"><i class="fa-solid fa-heart"></i> 관심상품</button></a>
+						</div>
+						<div class="naver-btn mt-4">
+							<p><img src="http://naseuri.com/portfolio/perfume/image/naver.png" alt="네이버로고" width="80">
+								네이버ID로 간편구매
+							<div class="mt-2 mb-2">
+								<a href="#" target="_blank"><button class="naver-pay"><img
+											src="http://naseuri.com/portfolio/perfume/image/naver-pay.png"
+											alt="네이버 페이로고" width="80"></button></a>
+								<a href="#" target="_blank"><button class="naver-keep">찜</button></a>
+							</div>
+							<div class="row row-cols-1 row-cols-lg-2 benefit">
+								<div class="col benefit-item">머니결제혜택 <span>최대 3% 적립 + 소득공제</span></div>
+								<div class="col benefit-item">현장결제 <span>결제할 때 마다, 월 50번 포인트 뽑기!</span></div>
+							</div>
+							</p>
+						</div>
+					</div>
+				</div>
+				<!-- review -->
+				<div class="row row-cols-3 mb-3 sub-review">
+					<div class="col">
+						<h3>REVIEW</h3>
+					</div>
+					<div class="col">
+						<!-- 상단 정렬 메뉴 -->
+						<div class="sort-container top-sort">
+							<button class="sort-button" onclick="toggleSort('topSort')">
+								추천순 <span class="arrow">▼</span>
+							</button>
+							<div class="sort-menu" id="topSort">
+								<div class="sort-option">
+									<label>
+										<input type="radio" name="topSortOption" value="recommend" checked>
+										<span class="radio-custom"></span>
+										추천순
+									</label>
+								</div>
+								<div class="sort-option">
+									<label>
+										<input type="radio" name="topSortOption" value="latest">
+										<span class="radio-custom"></span>
+										최신순
+									</label>
+								</div>
+								<div class="sort-option">
+									<label>
+										<input type="radio" name="topSortOption" value="rating">
+										<span class="radio-custom"></span>
+										별점순
+									</label>
+								</div>
+								<div class="sort-info">
+									<i class="info-icon">ⓘ</i>
+									리뷰 정렬 기준
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="col">
+						<div id="search-box">
+							<input type="text" placeholder="리뷰 키워드 검색">
+							<button><i class="fa-solid fa-magnifying-glass"></i></button>
+						</div>
+					</div>
+				</div>
+				<div id="review" class="mb-5">
+					<div class="d-flex flex-column row-vh">
+						<div class="container">
+							<div class="d-flex flex-column row-vh">
+								<div class="review-item w-100">
+									<a href="#">
+										<div class="container">
+											<div class="row justify-content-center align-items-center review-text">
+												<div class="col-lg-5 col-md-5 col-sm-12 text-left review-text-date p-0">
+													향이
+													좋습니다.오래가지 않아
+													조금
+													아쉽습니다. </div>
+												<div class="col text-muted">2024. 11. 30</div>
+												<div class="col col-md-3 text-muted">
+													<img src="http://naseuri.com/portfolio/perfume/image/icon/icon-ferfume.png"
+														width="30px" alt="">
+													페르몬 퍼퓸
+												</div>
+												<div class="col icon-star">
+													<i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+														class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+														class="fa-solid fa-star"></i>
+												</div>
+											</div>
+										</div>
+									</a>
+								</div>
+								<div class="review-item w-100">
+									<a href="#">
+										<div class="container">
+											<div class="row justify-content-center align-items-center review-text">
+												<div class="col-lg-5 col-md-5 col-sm-12 text-left p-0">향이 너무 좋아요. 자기전에
+													뿌리면
+													좋습니다.</div>
+												<div class="col text-muted">2024. 11. 30</div>
+												<div class="col col-md-3 text-muted">
+													<img src="http://naseuri.com/portfolio/perfume/image/icon/icon-ferfume.png"
+														width="30px" alt="">
+													페르몬 퍼퓸
+												</div>
+												<div class="col icon-star">
+													<i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+														class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+														class="fa-solid fa-star"></i>
+												</div>
+											</div>
+										</div>
+									</a>
+								</div>
+								<div class="review-item w-100">
+									<a href="#">
+										<div class="container">
+											<div class="row justify-content-center align-items-center review-text">
+												<div class="col-lg-5 col-md-5 col-sm-12 text-left p-0">
+													냄새 때문에 고민이 심각했는데 여러가지 써봐도 안되던데....</div>
+												<div class="col text-muted">2024. 11. 28</div>
+												<div class="col col-md-3 text-muted">
+													<img src="http://naseuri.com/portfolio/perfume/image/icon/icon-inner.png"
+														width="30px" alt="">
+													락토큐어 이너퍼퓸
+												</div>
+												<div class="col icon-star">
+													<i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+														class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+														class="fa-solid fa-star"></i>
+												</div>
+											</div>
+										</div>
+									</a>
+								</div>
+								<div class="review-item w-100">
+									<a href="#">
+										<div class="container">
+											<div class="row justify-content-center align-items-center review-text">
+												<div class="col-lg-5 col-md-5 col-sm-12 text-left p-0">
+													남치니는 없어서 남친 반응은 모르겠지만 저한테는 너무 조아요~....</div>
+												<div class="col text-muted">2024. 11. 27</div>
+												<div class="col col-md-3 text-muted">
+													<img src="http://naseuri.com/portfolio/perfume/image/icon/icon-ferfume.png"
+														width="30px" alt="">
+													페르몬 퍼퓸
+												</div>
+												<div class="col icon-star"><i class="fa-solid fa-star"></i><i
+														class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+														class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+												</div>
+											</div>
+										</div>
+									</a>
+								</div>
+								<div class="review-item w-100">
+									<a href="#">
+										<div class="container">
+											<div class="row justify-content-center align-items-center review-text">
+												<div class="col-lg-5 col-md-5 col-sm-12 text-left p-0">
+													무엇보다 밑이 찜찜함이 덜하고 상큼해요</div>
+												<div class="col text-muted">2024. 11. 27</div>
+												<div class="col col-md-3 text-muted">
+													<img src="http://naseuri.com/portfolio/perfume/image/icon/icon-inner.png"
+														width="30px" alt="">
+													락토큐어 이너퍼퓸
+												</div>
+												<div class="col icon-star"><i class="fa-solid fa-star"></i><i
+														class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+														class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+												</div>
+											</div>
+										</div>
+									</a>
+								</div>
+							</div>
+						</div>
+						<div class="btn-number">
+							<nav aria-label="Page navigation example" class="mt-2">
+								<ul class="pagination">
+									<li class="page-item">
+										<a class="page-link" href="#" aria-label="Previous">
+											<span aria-hidden="true">&laquo;</span>
+										</a>
+									</li>
+									<li class="page-item"><a class="page-link" href="#">1</a></li>
+									<li class="page-item"><a class="page-link" href="#">2</a></li>
+									<li class="page-item"><a class="page-link" href="#">3</a></li>
+									<li class="page-item"><a class="page-link" href="#">4</a></li>
+									<li class="page-item"><a class="page-link" href="#">5</a></li>
+									<li class="page-item"><a class="page-link" href="#">6</a></li>
+									<li class="page-item"><a class="page-link" href="#">7</a></li>
+									<li class="page-item"><a class="page-link" href="#">8</a></li>
+									<li class="page-item"><a class="page-link" href="#">9</a></li>
+									<li class="page-item"><a class="page-link" href="#">10</a></li>
+									<li class="page-item">
+										<a class="page-link" href="#" aria-label="Next">
+											<span aria-hidden="true">&raquo;</span>
+										</a>
+									</li>
+								</ul>
+							</nav>
+						</div>
+					</div>
+				</div>
+				<!-- 상품 페이지 카테고리 -->
+				<div class="row mb-5">
+					<ul class="menu">
+						<li class="selected active">
+							<a href="#introduction">상품상세</a>
+						</li>
+						<li class="selected">
+							<a href="#">리얼후기</a>
+							<span>930</span>
+						</li>
+						<li class="selected">
+							<a href="#">상품안내</a>
+						</li>
+					</ul>
+				</div>
+				<!-- 상품 상세페이지 -->
+				<div class="row" id="introduction">
+					<div class="introduction-img">
+						<img src="http://naseuri.com/portfolio/perfume/image/pheromone-1.jpg" alt="페르몬 퍼퓸 소개 페이지 1">
+						<img src="http://naseuri.com/portfolio/perfume/image/pheromone-2.gif" alt="페르몬 퍼퓸 소개 페이지 2">
+						<img src="http://naseuri.com/portfolio/perfume/image/pheromone-3.jpg" alt="페르몬 퍼퓸 소개 페이지 3">
+						<img src="http://naseuri.com/portfolio/perfume/image/pheromone-4.jpg" alt="페르몬 퍼퓸 소개 페이지 4">
+						<img src="http://naseuri.com/portfolio/perfume/image/pheromone-5.jpg" alt="페르몬 퍼퓸 소개 페이지 5">
+						<img src="http://naseuri.com/portfolio/perfume/image/pheromone-6.jpg" alt="페르몬 퍼퓸 소개 페이지 6">
+					</div>
+				</div>
+				<!-- 상품 페이지 카테고리 -->
+				<div class="row mb-4 mt-5">
+					<ul class="menu">
+						<li class="selected">
+							<a href="#introduction">상품상세</a>
+						</li>
+						<li class="selected active">
+							<a href="#">리얼후기</a>
+							<span>930</span>
+						</li>
+						<li class="selected">
+							<a href="#">상품안내</a>
+						</li>
+					</ul>
+				</div>
+				<!-- 하단 리뷰 -->
+				<div class="top-review mb-3">
+					<div class="product-review">
+						<h4 class="w-100">REVIEW <span>(930)</span> <a href="#">전체 상품</a></h4>
+						<div class="row">
+							<div class=" col review-star text-center my-3">
+								<h1><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+										class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+										class="fa-solid fa-star"></i> 4.6</h1>
+							</div>
+							<div class="col text-center my-3">
+								<a href="#" target="_blank">
+									<button class="review-btn">상품 리뷰 작성하기</button>
+								</a>
+								<p class="text-center text my-2">91%의 구매자가 이 상품을 좋아합니다.</p>
+							</div>
+						</div>
+						<div class="row sub-review">
+							<div class="col">
+								<h3 class="border-0 p-0">REVIEW</h3>
+							</div>
+							<div class="col">
+								<!-- 하단 정렬 메뉴 -->
+								<div class="sort-container bottom-sort">
+									<button class="sort-button" onclick="toggleSort('bottomSort')">
+										추천순 <span class="arrow">▼</span>
+									</button>
+
+									<div class="sort-menu" id="bottomSort">
+										<div class="sort-option">
+											<label>
+												<input type="radio" name="bottomSortOption" value="recommend" checked>
+												<span class="radio-custom"></span>
+												추천순
+											</label>
+										</div>
+										<div class="sort-option">
+											<label>
+												<input type="radio" name="bottomSortOption" value="latest">
+												<span class="radio-custom"></span>
+												최신순
+											</label>
+										</div>
+										<div class="sort-option">
+											<label>
+												<input type="radio" name="bottomSortOption" value="star">
+												<span class="radio-custom"></span>
+												별점순
+											</label>
+										</div>
+										<div class="sort-info">
+											<i class="info-icon">ⓘ</i>
+											리뷰 정렬 기준
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="col">
+								<div id="search-box">
+									<input type="text" placeholder="리뷰 키워드 검색">
+									<button><i class="fa-solid fa-magnifying-glass"></i></button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div id="review" class="mb-5">
+					<div class="d-flex flex-column row-vh">
+						<div class="container">
+							<div class="d-flex flex-column row-vh">
+								<div class="review-item w-100">
+									<a href="#">
+										<div class="container">
+											<div class="row justify-content-center align-items-center review-text">
+												<div class="col-lg-5 col-md-5 col-sm-12 text-left review-text-date p-0">
+													향이
+													좋습니다.오래가지 않아
+													조금
+													아쉽습니다. </div>
+												<div class="col text-muted">2024. 11. 30</div>
+												<div class="col col-md-3 text-muted">
+													<img src="http://naseuri.com/portfolio/perfume/image/icon/icon-ferfume.png"
+														width="30px" alt="">
+													페르몬 퍼퓸
+												</div>
+												<div class="col icon-star">
+													<i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+														class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+														class="fa-solid fa-star"></i>
+												</div>
+											</div>
+										</div>
+									</a>
+								</div>
+								<div class="review-item w-100">
+									<a href="#">
+										<div class="container">
+											<div class="row justify-content-center align-items-center review-text">
+												<div class="col-lg-5 col-md-5 col-sm-12 text-left p-0">향이 너무 좋아요. 자기전에
+													뿌리면
+													좋습니다.</div>
+												<div class="col text-muted">2024. 11. 30</div>
+												<div class="col col-md-3 text-muted">
+													<img src="http://naseuri.com/portfolio/perfume/image/icon/icon-ferfume.png"
+														width="30px" alt="">
+													페르몬 퍼퓸
+												</div>
+												<div class="col icon-star">
+													<i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+														class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+														class="fa-solid fa-star"></i>
+												</div>
+											</div>
+										</div>
+									</a>
+								</div>
+								<div class="review-item w-100">
+									<a href="#">
+										<div class="container">
+											<div class="row justify-content-center align-items-center review-text">
+												<div class="col-lg-5 col-md-5 col-sm-12 text-left p-0">
+													냄새 때문에 고민이 심각했는데 여러가지 써봐도 안되던데....</div>
+												<div class="col text-muted">2024. 11. 28</div>
+												<div class="col col-md-3 text-muted">
+													<img src="http://naseuri.com/portfolio/perfume/image/icon/icon-inner.png"
+														width="30px" alt="">
+													락토큐어 이너퍼퓸
+												</div>
+												<div class="col icon-star">
+													<i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+														class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+														class="fa-solid fa-star"></i>
+												</div>
+											</div>
+										</div>
+									</a>
+								</div>
+								<div class="review-item w-100">
+									<a href="#">
+										<div class="container">
+											<div class="row justify-content-center align-items-center review-text">
+												<div class="col-lg-5 col-md-5 col-sm-12 text-left p-0">
+													남치니는 없어서 남친 반응은 모르겠지만 저한테는 너무 조아요~....</div>
+												<div class="col text-muted">2024. 11. 27</div>
+												<div class="col col-md-3 text-muted">
+													<img src="http://naseuri.com/portfolio/perfume/image/icon/icon-ferfume.png"
+														width="30px" alt="">
+													페르몬 퍼퓸
+												</div>
+												<div class="col icon-star"><i class="fa-solid fa-star"></i><i
+														class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+														class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+												</div>
+											</div>
+										</div>
+									</a>
+								</div>
+								<div class="review-item w-100">
+									<a href="#">
+										<div class="container">
+											<div class="row justify-content-center align-items-center review-text">
+												<div class="col-lg-5 col-md-5 col-sm-12 text-left p-0">
+													무엇보다 밑이 찜찜함이 덜하고 상큼해요</div>
+												<div class="col text-muted">2024. 11. 27</div>
+												<div class="col col-md-3 text-muted">
+													<img src="http://naseuri.com/portfolio/perfume/image/icon/icon-inner.png"
+														width="30px" alt="">
+													락토큐어 이너퍼퓸
+												</div>
+												<div class="col icon-star"><i class="fa-solid fa-star"></i><i
+														class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+														class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+												</div>
+											</div>
+										</div>
+									</a>
+								</div>
+							</div>
+						</div>
+						<div class="btn-number">
+							<nav aria-label="Page navigation example" class="mt-2">
+								<ul class="pagination">
+									<li class="page-item">
+										<a class="page-link" href="#" aria-label="Previous">
+											<span aria-hidden="true">&laquo;</span>
+										</a>
+									</li>
+									<li class="page-item"><a class="page-link" href="#">1</a></li>
+									<li class="page-item"><a class="page-link" href="#">2</a></li>
+									<li class="page-item"><a class="page-link" href="#">3</a></li>
+									<li class="page-item"><a class="page-link" href="#">4</a></li>
+									<li class="page-item"><a class="page-link" href="#">5</a></li>
+									<li class="page-item"><a class="page-link" href="#">6</a></li>
+									<li class="page-item"><a class="page-link" href="#">7</a></li>
+									<li class="page-item"><a class="page-link" href="#">8</a></li>
+									<li class="page-item"><a class="page-link" href="#">9</a></li>
+									<li class="page-item"><a class="page-link" href="#">10</a></li>
+									<li class="page-item">
+										<a class="page-link" href="#" aria-label="Next">
+											<span aria-hidden="true">&raquo;</span>
+										</a>
+									</li>
+								</ul>
+							</nav>
+						</div>
+					</div>
+				</div>
+				<!-- 상품 페이지 카테고리 -->
+				<div class="row mt-5">
+					<ul class="menu">
+						<li class="selected">
+							<a href="#introduction">상품상세</a>
+						</li>
+						<li class="selected">
+							<a href="#">리얼후기</a>
+							<span>930</span>
+						</li>
+						<li class="selected active">
+							<a href="#">상품안내</a>
+						</li>
+					</ul>
+				</div>
+				<div class="product-information">
+					<ul>
+						<li>상품결제정보</li>
+						<li>배송정보</li>
+						<li>서비스문의</li>
+						<li>교환 및 반품정보</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- footer -->
+	<footer id="footer"></footer>
+
+	<!-- JS -->
+	<script src="./assets/js/script.js"></script>
+	<script src="./assets/js/topScroll.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.5/js/lightbox-plus-jquery.min.js"
+		integrity="sha512-/IJVg2oav2TggiFftaMSPgttHNmgu/0RSGP64Nm7wqYwjkxj4hAHLRMJi3QNTa22f4pIkvTsCpB848HEilV6MA=="
+		crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"
+		integrity="sha512-Eak/29OTpb36LLo2r47IpVzPBLXnAMPAVypbSZiZ4Qkf8p/7S/XRG5xp7OKWPPYfJT6metI+IORkR5G8F900+g=="
+		crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+	<script type="text/javascript" src="//dapi.kakao.com/v2/maps/sdk.js?appkey=APIKEY&libraries=LIBRARY"></script>
+	<script src="./assets/js/main.js"></script>
+	<script src="./assets/js/imgMouseover.js"></script>
+	<script src="./assets/js/rating1.js"></script>
+</body>
+
+</html>

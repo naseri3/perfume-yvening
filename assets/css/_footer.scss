@@ -1,0 +1,24 @@
+#footer {
+  background-color: $brand-main;
+  text-align: center;
+  color: #fff;
+  z-index: 999;
+  .footer-top,
+  .footer-bottom {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    ul {
+      li {
+        display: inline;
+        font-weight: normal;
+        margin-right: 30px;
+        font-size: 1rem;
+      }
+    }
+  }
+  .footer-middle {
+    font-weight: normal;
+    line-height: 1.7rem;
+    font-size: 1rem;
+  }
+}

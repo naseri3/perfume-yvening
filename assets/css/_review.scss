@@ -1,0 +1,62 @@
+@import 'config';
+@import 'mixins';
+
+/* review */
+.review-page {
+   background-color: $best-seller;
+   padding: 80px 0 50px;
+}
+#review {
+   margin: 0;
+   h2 {
+      letter-spacing: 1.2rem;
+      color: $brand-main;
+      padding: 50px;
+      font-size: 2rem;
+      a {
+         color: #666666;
+         font-size: 1rem;
+         letter-spacing: normal;
+         font-weight: normal;
+         float: right;
+         text-decoration: none;
+      }
+   }
+   .review-item {
+      background-color: #eaedef;
+      padding: 10px;
+      border-radius: 5px;
+      margin-bottom: 1rem;
+      border: $review-outline;
+      vertical-align: middle;
+      .review-text {
+         font-size: 1rem;
+         .icon-star {
+            color: $brand-main;
+            font-size: 1.2rem;
+         }
+         .review-text-date {
+            text-overflow: clip;
+            overflow: hidden;
+         }
+      }
+   }
+}
+
+@include mediaMd {
+   #review {
+      .review-item {
+         .review-text {
+            font-size: 0.9rem;
+            .review-text-date {
+               white-space: nowrap;
+               text-overflow: clip;
+               overflow: hidden;
+            }
+            .icon-star {
+               font-size: 0.85rem;
+            }
+         }
+      }
+   }
+}

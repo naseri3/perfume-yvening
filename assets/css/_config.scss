@@ -1,0 +1,49 @@
+/* color */
+$brand-main: #8c7ac0;
+$brand-navi-hover: #574f6e;
+$best-seller: #d7dcee;
+$best-seller-front: #cfd3e6;
+$best-seller-back: #bdc2dd;
+$review-outline: 1px solid #d9d9d9;
+$btn-bg-color: #3f2391;
+$text-color: #6c6484;
+
+/* box-shadow */
+$box-shadow: 8px 5px 10px 3px #acacac;
+$navi-shadow: 0px 3px 9px -1px #abb0ca;
+
+/* border */
+$box-border: 1px solid #d2d2d2;
+$btn-border: 1px solid #939393;
+
+body {
+   margin: 0 auto;
+   padding: 0;
+   font-size: 0.9rem;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+ul,
+li,
+p,
+span,
+div {
+   font-family: 'Roboto', '42dot Sans', serif;
+   margin: 0 auto;
+   padding: 0;
+}
+
+.bg-drand-light {
+   background-color: rgba(140, 122, 192);
+}
+.bg-drand-strong {
+   background-color: rgba(87, 79, 100);
+}
+
+.w-80 {
+   width: 80%;
+}

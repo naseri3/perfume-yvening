@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #brush-zone {
+            list-style-type: none;
+            margin: 25px 0 0 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        #brush-zone li {
+            position: relative;
+            margin: 5px 5px 5px 0;
+            width: 60px;
+            height: 40px;
+            border: 1px black solid;
+            border-radius: 5px;
+            text-align-last: center;
+        }
+
+        #brush-zone li:hover {
+            background-color: midnightblue;
+            color: #fff;
+        }
+
+        #brush-zone input,
+        #brush-zone label {
+            display: block;
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+        }
+
+        #brush-zone input[type='radio'] {
+            opacity: 0.011;
+            z-index: 100;
+        }
+
+        #brush-zone label {
+            cursor: pointer;
+            z-index: 90;
+            line-height: 2.4em;
+        }
+
+        input[type='radio']:checked+label {
+            background-color: midnightblue;
+            color: #fff;
+        }
+
+        #brush-zone li:focus-within {
+            border: #005ccc 2px solid;
+            width: 58px;
+            height: 38px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="brush-type-section">
+        <h4>브러쉬 모양</h4>
+        <ul id="brush-zone">
+            <li>
+                <input type="radio" name="brushType" id="line-brush" value="/">
+                <label for="line-brush"> / </label>
+            </li>
+            <li>
+                <input type="radio" name="brushType" id="citcle-brush" value="0" checked>
+                <label for="citcle-brush"> 0 </label>
+            </li>
+            <li>
+                <input type="radio" name="brushType" id="square-brush" value="ㅁ">
+                <label for="square-brush"> ㅁ </label>
+            </li>
+            <li>
+                <input type="radio" name="brushType" id="eraser-brush" value="지우개">
+                <label for="eraser-brush"> 지우개 </label>
+            </li>
+            <li>
+                <input type="radio" name="brushType" id="paint-brush" value="페인팅">
+                <label for="paint-brush"> 페인팅 </label>
+            </li>
+            <li>
+                <input type="radio" name="brushType" id="board-reset" value="초기화">
+                <label for="board-reset"> 초기화 </label>
+            </li>
+        </ul>
+    </div>
+</body>
+
+</html>

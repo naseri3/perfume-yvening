@@ -1,0 +1,152 @@
+@import 'config';
+
+#navbar {
+   margin: 0 auto;
+   .top-banner {
+      z-index: 120;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      height: 50px;
+      margin: 0 auto;
+      background-color: #000000;
+      padding: 10px;
+      .top-text {
+         text-align: center;
+         color: white;
+      }
+   }
+   .navbar {
+      position: fixed;
+      z-index: 120;
+      width: 100%;
+      top: 50px;
+      box-shadow: $navi-shadow;
+      .logo-img {
+         background-image: url('http://naseuri.com/portfolio/perfume/image/logo_w.png');
+         background-repeat: no-repeat;
+         width: 180px;
+         height: 27px;
+         display: block;
+      }
+      .navi-menu,
+      .navi-icons {
+         ul {
+            li {
+               display: inline;
+            }
+         }
+      }
+      .navi-menu {
+         .navi-item {
+            margin: 0 30px;
+            a {
+               text-decoration: none;
+               color: #fff;
+            }
+         }
+      }
+      .navi-icons {
+         .navi-icon {
+            margin: 0 10px;
+            .navi-link {
+               text-decoration: none;
+               i {
+                  color: #fff;
+               }
+            }
+         }
+      }
+   }
+}
+#mobile {
+   margin: 0 auto;
+   .top-banner {
+      z-index: 120;
+      position: fixed;
+      width: 100%;
+      height: 40px;
+      margin: 0 auto;
+      background-color: #000000;
+      padding: 10px;
+      top: 0;
+      .top-text {
+         text-align: center;
+         color: white;
+      }
+   }
+   .navbar {
+      margin-top: 40px;
+      background-color: $brand-navi-hover;
+   }
+   .offcanvas-header {
+      width: 100%;
+      .offcanvas-title {
+         margin-left: 0;
+      }
+   }
+   .offcanvas-body {
+      margin-left: 0;
+      .navbar-nav {
+         .nav-item {
+            font-size: 1.1rem;
+            margin: 0;
+            .nav-link {
+               color: rgba(255, 255, 255, 0.5);
+               &:focus {
+                  color: rgba(255, 255, 255, 1);
+               }
+            }
+         }
+      }
+      .navi-icons {
+         margin-top: 20px;
+         ul {
+            li {
+               display: inline;
+               margin: 0 10px;
+               i {
+                  color: rgba(255, 255, 255, 0.5);
+                  &:focus {
+                     color: rgba(255, 255, 255, 1);
+                  }
+               }
+            }
+         }
+      }
+   }
+}
+
+/* Scroll to Top */
+#scrolltoTop {
+   display: none;
+   position: fixed;
+   bottom: 90px;
+   right: 30px;
+   z-index: 99;
+   border: none;
+   outline: none;
+   background-color: rgba(0, 0, 0, 0.5);
+   padding: 15px;
+   border-radius: 10px;
+   color: #fff;
+   cursor: pointer;
+   text-decoration: none;
+   &:hover {
+      background-color: rgba(0, 0, 0, 0.7);
+   }
+}
+#talk {
+   background-image: url('http://naseuri.com/portfolio/perfume/image/icon/talk.png');
+   background-repeat: no-repeat;
+   background-size: cover;
+   background-position: center;
+   width: 57px;
+   height: 57px;
+   border-radius: 10px;
+   position: fixed;
+   right: 28px;
+   z-index: 999;
+   bottom: 20px;
+   opacity: 0.75;
+}
